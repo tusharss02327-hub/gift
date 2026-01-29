@@ -1,0 +1,667 @@
+<!DOCTYPE html>
+<html>
+<head>
+      <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">   
+    <title>Happy Marriage Anniversary</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair:ital,opsz,wght@0,5..1200,300..900;1,5..1200,300..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+ <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Swiper/8.4.7/swiper-bundle.min.css">
+
+
+</head>
+<style>
+    *{margin:0;padding:0;box-sizing:border-box;}
+body {  overflow-x: hidden;
+  font-family: 'Roboto', sans-serif;
+  background: linear-gradient(to bottom, #FFFFFF, #FFB6C1);
+}
+h1, h2, h3 {
+  font-family: 'Playfair Display', serif;
+}
+
+.navbar{box-shadow: 0 2px 15px rgba(255, 182, 193, 0.3);}
+.navbar-brand {
+  color: #FFB6C1!important;
+}
+.navbar-collapse {
+  max-height: none !important;
+  overflow: visible !important;
+}
+.nav-link {
+  color: white !important;
+}
+.nav-link:hover {
+  transform: scale(1.2);
+  transition: transform 0.3s ease;
+color: #FFB6C1!important;
+}
+
+#hero{background: url(ten.jpeg);background-size: cover;background-repeat: no-repeat;background-attachment: fixed;}
+.hero-section {
+  height: 100vh;
+  background: url('hero-photo.jpg') no-repeat center/cover;
+  color: white;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+}
+.animate-slide-in {
+  animation: slideIn 1s ease-out;
+}
+@keyframes slideIn {
+  from { transform: translateY(-50px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+.animate-heartbeat {
+    font-size: 3rem; 
+  animation: heartbeat 1s infinite;
+}
+@keyframes heartbeat {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.1); }
+  100% { transform: scale(1); }
+}
+.flip-card {
+  perspective: 1000px;
+  height: 18.75rem; 
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.flip-card-inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  transition: transform 0.6s;
+  transform-style: preserve-3d;
+}
+@media (hover: hover) and (pointer: fine) {
+  .flip-card:hover .flip-card-inner {
+    transform: rotateY(180deg);
+  }
+}
+
+/* Mobile click to flip */
+.flip-card.flipped .flip-card-inner {
+  transform: rotateY(180deg);
+}
+
+.flip-card-front, .flip-card-back {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+.flip-card-back {
+  background-color: #FFB6C1;
+  color: white;
+  transform: rotateY(180deg);
+  text-align: center;
+  padding: 1.25rem; /* 20px = 1.25rem */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+/* Mobile responsive */
+@media (max-width: 576px) {
+  .flip-card {
+    height: 15.625rem; /* 250px = 15.625rem */
+  }
+  
+  .flip-card-front img {
+    height: 15.625rem !important; /* 250px = 15.625rem */
+  }
+}
+
+
+
+/* Zoom Animation */
+.animate-zoom:hover {
+  transform: scale(1.05);
+  transition: transform 0.3s ease;
+}
+
+/* Fade In */
+.animate-fade-in {
+  animation: fadeIn 2s ease-in;
+}
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+/* Ye add karo */
+.flip-card {
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Ye line add karo */
+.flip-card-front, .flip-card-back {
+  -webkit-backface-visibility: hidden;
+}
+
+/* Hover wali line ko isse replace karo */
+@media (hover: hover) and (pointer: fine) {
+  .flip-card:hover .flip-card-inner {
+    transform: rotateY(180deg);
+  }
+}
+.flip-card.flipped .flip-card-inner {
+  transform: rotateY(180deg);
+}
+
+.swiper-container {
+   display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  font-family: Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-size: 14px;
+  color: #000;
+  padding: 0;
+  margin: 0;}
+.swiper{
+  width: 100%;
+  padding-top: 50px;
+  padding-bottom: 50px;
+}
+
+.swiper-slide {
+  background-position: center;
+  background-size: cover;
+  width: 20rem;
+  background-color: #fff;
+  overflow: hidden;
+  border-radius: 8px;
+}
+
+.picture {
+  width: 20rem;
+  height: 20rem;
+  overflow: hidden;}
+
+  
+.picture img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+
+.detail {
+  padding:  1.5625rem 1.25rem;
+  font-weight: 600;
+  text-align: center;}
+  
+.detail h3 {
+    margin: 0;
+    font: size 1.25em;
+  }
+  
+  span {
+    display: block;
+    font-size: 1rem;
+    color: #f44336;
+  }
+
+
+.anniversary-section {
+  background: linear-gradient(135deg, #fff5f7, #fbeaea);
+}
+
+.anniv-title {
+  font-family: 'Playfair Display', serif;
+  font: size 3.25em;
+  color: #2c2c2c;
+}
+
+.anniv-text {
+  font-family: 'Poppins', sans-serif;
+  font: size 1.3125em;
+  line-height: 1.8;
+  color: #555;
+}
+
+.anniv-signature {
+  font-size: 1.0625rem;
+  color:#777;}
+
+
+
+/* 📱 Mobile Responsive */
+@media (max-width: 768px) {
+  .anniv-title {
+    font-size: 36px;
+  }
+  .anniv-text {
+    font-size: 18px;
+  }
+}
+
+@media (max-width: 768px) {
+  .animate-heartbeat {
+    font-size: 1.875rem; /* 30px = 1.875rem */
+  }
+}
+.gallery-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.625rem;
+  color: #4b3621;
+}
+
+.gallery-img {
+  width: 100%;
+  object-fit: cover;
+  border-radius: 16px;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.08);
+}
+
+/* Heights */
+.gallery-img.tall {
+  height:32.5rem
+}
+
+.gallery-img.wide {
+  height:  15.625rem;
+}
+
+.gallery-img.normal {
+  height:15.625rem;
+}
+
+.foot p {
+  font-size: 1rem;
+  line-height: 1.6;
+  margin-bottom: 0;
+}
+
+@media (max-width: 576px) {
+.foot p {
+    font-size: 0.875rem; 
+  }
+}
+
+/* Mobile fix */
+@media (max-width: 768px) {
+  .gallery-img.tall,
+  .gallery-img.wide,
+  .gallery-img.normal {
+    height: 220px;
+  }
+}
+
+
+@media (max-width: 768px) {
+  .hero-section .display-3 {
+    font-size: 2rem !important;
+  }
+}
+
+@media (max-width: 991px) {
+  .navbar-collapse {
+    background-color: #212529;
+    padding: 1rem; 
+    border-radius: 0.5rem;
+    margin-top: 0.625rem;
+  }
+}
+@media (max-width: 768px) {
+  .anniv-title {
+    font-size: 2.25rem; 
+  }
+  .anniv-text {
+    font-size: 1.125rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .gallery-title {
+    font-size: 2rem; 
+  }
+  
+  .gallery-img.tall,
+  .gallery-img.wide,
+  .gallery-img.normal {
+    height: 13.75rem;
+  }
+}
+</style>
+
+<body>
+<!-- Navbar -->
+  <nav class="navbar navbar-expand-lg bg-dark navbar-dark fixed-top"  data-aos="fade-down">
+    <div class="container">
+      <a class="navbar-brand" href="#">Didi & Jiju  ❤️</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item px-3"><a class="nav-link" href="#hero">Home</a></li>
+          <li class="nav-item px-3"><a class="nav-link" href="#gallery">Gallery</a></li>
+          <li class="nav-item px-3"><a class="nav-link" href="#moments">Best Moments</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>  
+
+<!--hero section-->
+
+<section id="hero" class="hero-section d-flex align-items-center">
+  <div class="container text-center">
+    <h1 class="display-3 display-md-1 animate-slide-in">Happy 2nd Wedding Anniversary</h1>
+    <p class="lead">Wishing you endless love and happiness ❤️</p>
+    <div class="heart animate-heartbeat">❤️</div>
+  </div>  
+</section>
+
+<!--text massage-->
+<section class="py-4 py-md-5 anniversary-section">
+  <div class="container">
+    <div class="row justify-content-center">
+      <div class="col-12 col-md-10 col-lg-8 text-center">
+        
+        <h2 class="anniv-title mb-4" data-aos="fade-right">
+          Happy Wedding Anniversary
+        </h2>
+
+        <p class="anniv-text" data-aos="fade-left">
+          Aap dono ka rishta sirf saath chalne ka nahi,<br>
+          balki har mushkil aur har khushi ko saath jeene ka hai.
+          <br><br>
+          Saath muskurana, saath sapne dekhna,<br>
+          aur zindagi ke har mod par ek dusre ka haath thame rehna —
+          yahi sachi shadi ki pehchaan hai.
+          <br><br>
+          Aap dono ki jodi hamesha aise hi<br>
+          pyaar, samarpan aur vishwas se bhari rahe.
+        </p>
+
+        <span class="anniv-signature d-block mt-4">
+          ❤️With Love, Your Family
+        </span>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Slider main container -->
+<div class="swiper-container" data-aos="fade-up-left" data-aos-duration="2000">
+ <div class="swiper">   
+  <div class="swiper-wrapper">
+    <!-- Slides -->
+    <div class="swiper-slide">
+      <div class="picture">
+        <img src="b2.jpeg" alt="neha">
+      </div>
+      <div class="detail">
+        <h3>Neha jangir</h3>
+        <span>The Early Days</span>
+      </div>
+    </div>
+    <div class="swiper-slide">
+      <div class="picture">
+        <img src="eleven.jpeg" alt="neha" style="object-position: 75% 25%;">
+      </div>
+      <div class="detail">
+        <h3>Amit Sharma
+        </h3>
+        <span>The Early Days</span>
+      </div>
+    </div>
+    <div class="swiper-slide">
+      <div class="picture">
+        <img src="b4.JPG" alt="neha">
+      </div>
+      <div class="detail">
+        <h3>Engagement</h3>
+        <span>29-05-23</span>
+      </div>
+    </div>
+    <div class="swiper-slide">
+      <div class="picture">
+        <img src="w2.jpeg" alt="neha">
+      </div>
+      <div class="detail">
+        <h3>Marriage</h3>
+        <span>30-01-24</span>
+      </div>
+    </div>
+    <div class="swiper-slide">
+      <div class="picture">
+        <img src="w1.jpeg" alt="neha" style="object-position: 0;">
+      </div>
+      <div class="detail">
+        <h3>New life</h3>
+        <span>
+        </span>
+      </div>
+    </div>
+    <div class="swiper-slide">
+      <div class="picture">
+        <img src="w4.jpeg" alt="neha">
+      </div>
+      <div class="detail">
+        <h3>good time</h3>
+        <span></span>
+      </div>
+    </div>
+  </div>
+  <!-- If we need pagination -->
+  <div class="swiper-pagination"></div>
+
+  <!-- If we need navigation buttons -->
+  <!--     <div class="swiper-button-prev"></div> -->
+  <!--     <div class="swiper-button-next"></div> -->
+
+  <!-- If we need scrollbar -->
+  <div class="swiper-scrollbar d-none"></div>
+</div>
+</div>
+
+
+
+<!--gallery section-->
+<section id="gallery" class="py-4 py-md-5 gallery-wrap bg-light">
+  <div class="container">
+
+    <h2 class="text-center mb-5 gallery-title" data-aos="fade-down" data-aos-duration="1000">
+      Moments We Cherish
+    </h2>
+
+    <!-- ROW 1 -->
+    <div class="row g-4">
+
+      <!-- Left Big -->
+      <div class="col-md-6">
+        <img src="two.jpeg" class="img-fluid gallery-img tall rial" style="object-position: 20% 25%;">
+      </div>
+
+      <!-- Right stacked -->
+      <div class="col-md-6">
+        <div class="row g-4">
+          <div class="col-12">
+            <img src="g1.jpeg" class="img-fluid gallery-img wide" style="object-position: 0 20%;">
+          </div>
+          <div class="col-12">
+            <img src="g2.jpeg" class="img-fluid gallery-img normal">
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- ROW 2 -->
+    <div class="row g-4 mt-1">
+
+      <div class="col-md-4">
+        <img src="g3.jpeg" class="img-fluid gallery-img normal">
+      </div>
+
+      <div class="col-md-4">
+        <img src="g4.jpeg" class="img-fluid gallery-img normal">
+      </div>
+
+      <div class="col-md-4">
+        <img src="g5.jpeg" class="img-fluid gallery-img tall" style="object-position: 0 64%;height: 250px;">
+      </div>
+
+    </div>
+
+    <!-- ROW 3 -->
+    <div class="row g-4 mt-1">
+
+      <div class="col-md-6">
+        <img src="g6.jpeg" class="img-fluid gallery-img wide" style="object-position: 0 33%;">
+      </div>
+
+      <div class="col-md-6">
+      <img src="g7.JPG" class="img-fluid gallery-img wide" style="object-position: 0 33%;">
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+
+
+  <!-- Best Moments with Flip Cards -->
+  <section id="moments" class="py-5" data-aos="zoom-in">
+    <div class="container">
+      <h2 class="text-center mb-4">Best Moments</h2>
+      <div class="row">
+        <div class="col-md-3 col-sm-6 mb-4">
+          <div class="flip-card">
+            <div class="flip-card-inner">
+              <div class="flip-card-front"><img src="w2.jpeg" alt="Moment 1" style="width:100%; height:300px;object-fit: contain;"></div>
+                <div class="flip-card-back"><h3>Wedding Day</h3><p>The day our family grew stronger!</p></div>
+              </div>
+          </div>
+        </div>
+        <div class="col-md-3 col-sm-6 mb-4">
+          <div class="flip-card" onclick="this.classList.toggle('flipped')">
+            <div class="flip-card-inner">
+              <div class="flip-card-front"><img src="w3.jpeg" alt="Moment 2" style="width:100%; height:300px;object-fit: contain;"></div>
+              <div class="flip-card-back"><h3>First Trip</h3><p>Adventures together!</p></div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-3 col-sm-6 mb-4">
+          <div class="flip-card" onclick="this.classList.toggle('flipped')">
+            <div class="flip-card-inner">
+              <div class="flip-card-front"><img src="w4.jpeg" alt="Moment 3" style="width:100%; height:300px;object-fit: contain;"></div>
+              <div class="flip-card-back"><h3>Family Time</h3><p>Laughter and love!</p></div>
+            </div>
+          </div>
+        </div>
+         <div class="col-md-3 col-sm-6 mb-4">
+          <div class="flip-card" onclick="this.classList.toggle('flipped')">
+            <div class="flip-card-inner">
+              <div class="flip-card-front"><img src="time.jpeg" alt="Moment 4" style="width:100%; height:300px;object-fit: contain;"></div>
+              <div class="flip-card-back"><h3>Time Spent</h3><p>Laughter and love!</p></div>
+            </div>
+          </div>
+        </div>  
+      </div>
+    </div>
+  </section>
+
+ <!-- Footer -->
+  <footer class="foot bg-dark text-white py-4">
+    <div class="container text-center">
+      <p class="animate-fade-in">To Didi & Jiju — may your journey together always be blessed with love, trust, and joy ❤️❤️ <br></br>Made with love by Tushar!</p>
+    </div>
+  </footer>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Swiper/8.4.7/swiper-bundle.min.js"></script>
+<script>
+
+  AOS.init();
+
+
+var swiper = new Swiper(".swiper", {
+  effect: "coverflow",
+  grabCursor: true,
+  centeredSlides: true,
+  slidesPerView: "auto",
+  coverflowEffect: {
+    rotate: 20,
+    stretch: 0,
+    depth: 350,
+    modifier: 1,
+    slideShadows: true
+  },
+  pagination: {
+    el: ".swiper-pagination"
+  }
+});
+
+
+document.addEventListener('DOMContentLoaded', function() {
+  const flipCards = document.querySelectorAll('.flip-card');
+  
+  flipCards.forEach(card => {
+    card.addEventListener('click', function(e) {
+      e.preventDefault();
+      this.classList.toggle('flipped');
+    });
+  });
+});
+</script>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
