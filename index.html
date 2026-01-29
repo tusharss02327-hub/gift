@@ -133,26 +133,7 @@ color: #FFB6C1!important;
   from { opacity: 0; }
   to { opacity: 1; }
 }
-/* Ye add karo */
-.flip-card {
-  cursor: pointer;
-  -webkit-tap-highlight-color: transparent;
-}
 
-/* Ye line add karo */
-.flip-card-front, .flip-card-back {
-  -webkit-backface-visibility: hidden;
-}
-
-/* Hover wali line ko isse replace karo */
-@media (hover: hover) and (pointer: fine) {
-  .flip-card:hover .flip-card-inner {
-    transform: rotateY(180deg);
-  }
-}
-.flip-card.flipped .flip-card-inner {
-  transform: rotateY(180deg);
-}
 
 .swiper-container {
    display: flex;
@@ -200,7 +181,7 @@ color: #FFB6C1!important;
   
 .detail h3 {
     margin: 0;
-    font-size :1.25em;
+    font-size:1.25em;
   }
   
   span {
@@ -216,32 +197,21 @@ color: #FFB6C1!important;
 
 .anniv-title {
   font-family: 'Playfair Display', serif;
-  font: size 3.25em;
+  font-size: 3.25em;
   color: #2c2c2c;
 }
 
 .anniv-text {
   font-family: 'Poppins', sans-serif;
-  font: size 1.3125em;
+  font-size:1.3125em;
   line-height: 1.8;
   color: #555;
 }
 
 .anniv-signature {
   font-size: 1.0625rem;
-  color:#777;}
+  color:#777; font-style: italic;}
 
-
-
-/* 📱 Mobile Responsive */
-@media (max-width: 768px) {
-  .anniv-title {
-    font-size: 36px;
-  }
-  .anniv-text {
-    font-size: 18px;
-  }
-}
 
 @media (max-width: 768px) {
   .animate-heartbeat {
@@ -515,7 +485,7 @@ color: #FFB6C1!important;
       </div>
 
       <div class="col-md-4">
-        <img src="g5.jpeg" class="img-fluid gallery-img tall" style="object-position: 0 64%;height: 250px;">
+        <img src="g5.jpeg" class="img-fluid gallery-img normal" style="object-position: 0 64%;height: 250px;">
       </div>
 
     </div>
@@ -552,7 +522,7 @@ color: #FFB6C1!important;
           </div>
         </div>
         <div class="col-md-3 col-sm-6 mb-4">
-          <div class="flip-card" onclick="this.classList.toggle('flipped')">
+          <div class="flip-card">
             <div class="flip-card-inner">
               <div class="flip-card-front"><img src="trip.jpeg" alt="Moment 2" style="width:100%; height:300px;object-fit: contain;"></div>
               <div class="flip-card-back"><h3>First Trip</h3><p>Adventures together!</p></div>
@@ -560,7 +530,7 @@ color: #FFB6C1!important;
           </div>
         </div>
         <div class="col-md-3 col-sm-6 mb-4">
-          <div class="flip-card" onclick="this.classList.toggle('flipped')">
+          <div class="flip-card">
             <div class="flip-card-inner">
               <div class="flip-card-front"><img src="w4.jpeg" alt="Moment 3" style="width:100%; height:300px;object-fit: contain;"></div>
               <div class="flip-card-back"><h3>Family Time</h3><p>Laughter and love!</p></div>
@@ -568,7 +538,7 @@ color: #FFB6C1!important;
           </div>
         </div>
          <div class="col-md-3 col-sm-6 mb-4">
-          <div class="flip-card" onclick="this.classList.toggle('flipped')">
+          <div class="flip-card">
             <div class="flip-card-inner">
               <div class="flip-card-front"><img src="time.jpeg" alt="Moment 4" style="width:100%; height:300px;object-fit: contain;"></div>
               <div class="flip-card-back"><h3>Time Spent</h3><p>Laughter and love!</p></div>
