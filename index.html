@@ -14,7 +14,9 @@
 </head>
 <style>
     *{margin:0;padding:0;box-sizing:border-box;}
-body {  overflow-x: hidden;
+
+html{ overflow-x: hidden !important;}    
+body { overflow-x: hidden !important;
   font-family: 'Roboto', sans-serif;
   background: linear-gradient(to bottom, #FFFFFF, #FFB6C1);
 }
@@ -28,6 +30,7 @@ h1, h2, h3 {
 }
 .navbar-collapse {
   max-height: none !important;
+    overflow-x: hidden;
   overflow: visible !important;
 }
 .nav-link {
@@ -66,8 +69,11 @@ color: #FFB6C1!important;
   perspective: 1000px;
   height: 18.75rem; 
   cursor: pointer;
+    touch-action: manipulation;
   -webkit-tap-highlight-color: transparent;
 }
+
+.row{max-width: 100%;overflow-x: hidden;}
 
 .flip-card-inner {
   position: relative;
@@ -80,6 +86,9 @@ color: #FFB6C1!important;
   .flip-card:hover .flip-card-inner {
     transform: rotateY(180deg);
   }
+}
+.flip-card-front img {
+  pointer-events: none;
 }
 
 /* Mobile click to flip */
@@ -141,6 +150,7 @@ color: #FFB6C1!important;
   align-items: center;
   min-height: 100vh;
   font-family: Helvetica Neue, Helvetica, Arial, sans-serif;
+    overflow: hidden !important;
   font-size: 14px;
   color: #000;
   padding: 0;
@@ -223,7 +233,12 @@ color: #FFB6C1!important;
   font-size: 2.625rem;
   color: #4b3621;
 }
-
+@media (max-width: 576px) {
+  .stum{
+    object-fit: cover;
+    object-position: top center;
+  }
+}
 .gallery-img {
   width: 100%;
   object-fit: cover;
@@ -278,12 +293,12 @@ color: #FFB6C1!important;
   }
 }
 
-@media (max-width: 991px) {
+@media (max-width: 576px) {
   .navbar-collapse {
     background-color: #212529;
     padding: 1rem; 
-    border-radius: 0.5rem;
-    margin-top: 0.625rem;
+    border-radius:0;
+    margin-top: 0
   }
 }
 @media (max-width: 768px) {
@@ -306,6 +321,75 @@ color: #FFB6C1!important;
     height: 13.75rem;
   }
 }
+@media (max-width: 576px) {
+
+  .mobile-menu {
+    position: fixed;
+    top: 0;
+    right: -100%;
+    width: 75%;
+    height: 100vh;
+    background-color: #212529;
+    padding: 2rem 1.5rem;
+    transition: right 0.4s ease;
+    z-index: 1050;
+  }
+
+  .mobile-menu.show {
+    right: 0;
+  }
+
+  /* menu items right aligned */
+  .mobile-menu .navbar-nav {
+    align-items: flex-end;
+  }
+
+  .mobile-menu .nav-link {
+    font-size: 1.2rem;
+    padding: 0.75rem 0;
+  }
+
+}
+.navbar-toggler {
+  border: none;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #ffb6c1, #ff7aa2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.navbar-toggler:focus {
+  box-shadow: none;
+}
+
+.navbar-toggler-icon {
+  filter: invert(1);
+}
+@media (max-width: 576px) {
+
+  .menu-close {
+    position: absolute;
+    top: 1rem;
+    left: 1rem;
+    font-size: 2rem;
+    background: none;
+    border: none;
+    color: #fff;
+    cursor: pointer;
+  }
+
+}
+.menu-close {
+  transition: transform 0.3s ease;
+}
+.menu-close:hover {
+  transform: rotate(90deg);
+}
+
+
 </style>
 
 <body>
@@ -314,9 +398,13 @@ color: #FFB6C1!important;
     <div class="container">
       <a class="navbar-brand" href="#">Didi & Jiju  ❤️</a>
       <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
-        <span class="navbar-toggler-icon"></span>
+     
+
       </button>
-      <div class="collapse navbar-collapse" id="navbarNav">
+    <div class="collapse navbar-collapse mobile-menu" id="navbarNav">
+<button class="menu-close" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+  ✕
+</button>
         <ul class="navbar-nav ms-auto">
           <li class="nav-item px-3"><a class="nav-link" href="#hero">Home</a></li>
           <li class="nav-item px-3"><a class="nav-link" href="#gallery">Gallery</a></li>
@@ -477,7 +565,7 @@ color: #FFB6C1!important;
     <div class="row g-4 mt-1">
 
       <div class="col-md-4">
-        <img src="g3.jpeg" class="img-fluid gallery-img normal">
+        <img src="g3.jpeg" class="img-fluid gallery-img normal stum">
       </div>
 
       <div class="col-md-4">
