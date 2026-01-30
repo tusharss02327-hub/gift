@@ -126,7 +126,9 @@ color: #FFB6C1!important;
   }
 }
 
-
+.menu-close {
+  display: none;
+}
 
 /* Zoom Animation */
 .animate-zoom:hover {
@@ -371,6 +373,7 @@ color: #FFB6C1!important;
 @media (max-width: 576px) {
 
   .menu-close {
+  display: block;
     position: absolute;
     top: 1rem;
     left: 1rem;
@@ -389,7 +392,13 @@ color: #FFB6C1!important;
   transform: rotate(90deg);
 }
 
-
+@media (max-width: 576px) {
+  .hero-bg {
+    background-size: cover;
+    background-position: center top;
+    background-repeat: no-repeat;
+  }
+}
 </style>
 
 <body>
